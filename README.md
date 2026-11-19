@@ -12,7 +12,7 @@ Ingeniero de software y desarrollador Full Stack con sólida experiencia constru
 | Categoría | Tecnologías y Herramientas |
 | :--- | :--- |
 | **Frontend** | JavaScript (ES6+), TypeScript, React, Angular, Nuxt.js, RxJS, HTML5, Tailwind CSS |
-| **Backend** | PHP (Symfony, Laravel, CakePHP), Node.js, Express |
+| **Backend** | PHP (Symfony, Laravel, CakePHP), Node.js, NestJS, Express |
 | **Bases de Datos** | MySQL, MariaDB, Gestiones vía herramientas de consulta avanzada |
 | **DevOps & Entornos** | Docker, Git, Linux (WSL), Jenkins, Google Cloud Platform (GCP), cPanel |
 
