@@ -20,8 +20,10 @@ Ingeniero de software y desarrollador Full Stack con sólida experiencia constru
 
 ### 🚀 Proyectos Destacados
 
-* **[Sistema de Cotización y Presupuestos](https://github.com/jaimote/soluciones-vertika)** — Aplicación web multi-contenedor orientada a cálculo de presupuestos y gestión de servicios especializados (Backend en Node.js y arquitectura modular).
-* **[Gestión de Usuarios Full Stack](https://github.com/jaimote/angular-springboot-node-user-management)** — Plataforma integrada utilizando Angular, Spring Boot y Node.js para administración y control de accesos.
+> 🔒 *Algunos proyectos son privados por acuerdos con clientes. Puedo mostrar demos o detalles técnicos bajo solicitud.*
+
+* **Sistema de Cotización y Presupuestos** 🔒 — Aplicación web multi-contenedor orientada a cálculo de presupuestos y gestión de servicios especializados (Backend en Node.js y arquitectura modular).
+* **Gestión de Usuarios Full Stack** 🔒 — Plataforma integrada utilizando Angular, Spring Boot y Node.js para administración y control de accesos.
 
 <!-- --- -->
 <!-- 
